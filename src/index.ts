@@ -1,4 +1,8 @@
 class Node24CiGuard {
+  name: string;
+  version: string;
+  vendor: string;
+
   constructor() {
     this.name = 'node24-ci-guard';
     this.version = '0.1.0';
