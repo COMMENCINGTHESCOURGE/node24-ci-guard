@@ -1,0 +1,27 @@
+{
+  "name": "Node 24 CI Guard",
+  "version": "0.1.0",
+  "description": "Drop-in GitHub Actions workflow that forces Node.js 24 and suppresses the June 2026 deprecation failure. Framework-agnostic.",
+  "author": "Guinea Pig Trench LLC",
+  "license": "MIT",
+  "runs": {
+    "using": "node20"
+  },
+  "inputs": {
+    "node-version": {
+      "description": "Node.js version to install",
+      "default": "24",
+      "required": false
+    },
+    "working-directory": {
+      "description": "Subdirectory containing the app (e.g. apps/web)",
+      "default": ".",
+      "required": false
+    },
+    "skip-build": {
+      "description": "Set true to skip framework build step",
+      "default": "false",
+      "required": false
+    }
+  }
+}

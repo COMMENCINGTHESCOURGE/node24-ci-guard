@@ -1,0 +1,25 @@
+{
+  "name": "node24-ci-guard",
+  "version": "0.1.0",
+  "description": "Guards CI pipelines against Node.js 20 deprecation and enforces Node 24 with optional framework-aware build steps.",
+  "main": "src/index.ts",
+  "bin": {
+    "node24-ci-guard": "./src/cli.ts"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "install-action": "node src/cli.ts install"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "fs-extra": "^11.2.0",
+    "inquirer": "^9.2.0"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^20.19.41",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
